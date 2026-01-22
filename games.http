@@ -1,0 +1,29 @@
+GET http://localhost:5118/games
+
+###
+GET http://localhost:5118/games/4
+###
+POST http://localhost:5118/games
+Content-Type: application/json
+
+{
+    "name": "teest game",
+    "genreId": 1,
+    "price": 89.99,
+    "releaseDate": "2024-12-01"
+}   
+###
+PUT http://localhost:5118/games/2
+Content-Type: application/json
+
+{
+    "name": "temple run turbo",
+    "genreId": 1,
+    "price": 79.99,
+    "releaseDate": "2024-12-01"
+}
+###
+DELETE http://localhost:5118/games/4
+
+###
+GET http://localhost:5118/genres
